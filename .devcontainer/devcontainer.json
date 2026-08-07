@@ -1,0 +1,4 @@
+{
+  "name": "Java Web Project",
+  "postStartCommand": "docker compose up -d"
+}

@@ -1,0 +1,7 @@
+services:
+  mercury-web:
+    image: mercury-app:latest
+    container_name: mercury-web
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
